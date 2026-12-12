@@ -1,0 +1,4 @@
+interface:
+  display_name: "英文书精读"
+  short_description: "把英文电子书变成可逐课续读的中文辅助精读课"
+  default_prompt: "用 $english-book-close-reading 把这本英文书做成逐课精读课，先给全书地图并带我读第一小段。"
